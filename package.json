@@ -1,0 +1,11 @@
+{
+  "dependencies": {
+    "@sendgrid/mail": "^8.1.5",
+    "jsonwebtoken": "^9.0.2",
+    "twilio": "^5.8.2"
+  },
+  "devDependencies": {
+    "@types/jsonwebtoken": "^9.0.10",
+    "@types/node": "^24.3.0"
+  }
+}

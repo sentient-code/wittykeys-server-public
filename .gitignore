@@ -1,0 +1,14 @@
+node_modules/
+functions/node_modules/
+functions/lib/
+.firebase/
+.firebaserc
+.env
+.env.*
+service-account.json
+*serviceAccount*.json
+*.key.json
+*.pem
+*.p8
+.DS_Store
+coverage/
