@@ -75,6 +75,8 @@ In deployed Firebase Functions, credentials are provided by the runtime. In loca
 ## Related Links
 
 - WittyKeys Android app: https://play.google.com/store/apps/details?id=project.witty.keys
+- WittyKeys website: https://wittykeys.com
+- WittyKeys case study: https://wittykeys.com/abhishek/case-studies/wittykeys
 - Portfolio: https://wittykeys.com/abhishek
 
 ## License
